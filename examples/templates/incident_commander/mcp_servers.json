@@ -1,0 +1,16 @@
+{
+  "hive-tools": {
+    "transport": "stdio",
+    "command": "uv",
+    "args": ["run", "python", "mcp_server.py", "--stdio"],
+    "cwd": "../../../tools",
+    "description": "Global Hive tools including GitHub and Slack"
+  },
+  "incident-tools": {
+    "transport": "stdio",
+    "command": "uv",
+    "args": ["run", "python", "incident_tools.py"],
+    "cwd": ".",
+    "description": "Bespoke local tools for PagerDuty and Jira"
+  }
+}
